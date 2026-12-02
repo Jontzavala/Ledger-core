@@ -49,6 +49,13 @@
             <artifactId>spring-boot-starter-actuator</artifactId>
         </dependency>
 
+        <!-- Commons Text: string utilities for formatting journal entry descriptions -->
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-text</artifactId>
+            <version>1.9</version>
+        </dependency>
+
         <!-- PostgreSQL JDBC driver (runtime only — no compile-time API needed) -->
         <dependency>
             <groupId>org.postgresql</groupId>
